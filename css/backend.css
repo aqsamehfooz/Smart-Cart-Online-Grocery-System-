@@ -1,0 +1,112 @@
+/* Auth & Backend Integration Styles (matches existing Smart Cart design) */
+.auth-tabs {
+  display: inline-flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.auth-tab {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #f2f5f1;
+  color: #53635e;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.auth-tab.active {
+  background: var(--deep);
+  color: #fff;
+}
+
+.auth-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.auth-error {
+  color: #a12f2f;
+  background: #ffe8e8;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.service-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.service-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+  background: #f2f5f1;
+  color: #53635e;
+}
+
+.service-chip.online {
+  background: #eaf8ef;
+  color: #126b5c;
+}
+
+.service-chip .dot-sm {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9aa5a0;
+}
+
+.service-chip.online .dot-sm {
+  background: #16846d;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.avatar-upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #eaf8ef;
+  color: var(--deep);
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.notif-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.payment-note {
+  background: #f6f8f5;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 11px;
+  color: #53635e;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .auth-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Smart Cart — Fresh groceries, smarter shopping</title>
+
+  <!-- Separated Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/screens.css">
+  <link rel="stylesheet" href="css/backend.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" id="brandMark"></span>
+        smart cart<span class="brand-dot">.</span>
+      </div>
+      <div class="search-wrap">
+        <span id="searchIcon"></span>
+        <input id="globalSearch" placeholder="Search for groceries, vegetables ..." aria-label="Search products">
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="topBellBtn" onclick="showPage('notifications')" aria-label="Notifications"></button>
+        <div class="avatar" onclick="showPage('profile')" title="Profile">A</div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebarNav"></aside>
+      <main class="main" id="appMain"></main>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav"></nav>
+
+    <button
+      class="floating-ai"
+      id="floatingAiBtn"
+      onclick="openQuickAssistant()"
+      title="Quick AI assistant"
+      aria-label="Quick AI assistant"
+    ></button>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <!-- Separated Data Files (used for instant display & offline fallback) -->
+  <script src="data/icons.js"></script>
+  <script src="data/navigation.js"></script>
+  <script src="data/categories.js"></script>
+  <script src="data/products.js"></script>
+  <script src="data/productPhotos.js"></script>
+  <script src="data/orderConfig.js"></script>
+  <script src="data/notifications.js"></script>
+  <script src="data/assistantData.js"></script>
+  <script src="data/profileData.js"></script>
+
+  <!-- Core App Logic & REST API Client -->
+  <script src="js/utils.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/assistantEngine.js"></script>
+  <script src="js/quickAssistant.js"></script>
+
+  <!-- Individual Screen Files -->
+  <script src="screens/home.js"></script>
+  <script src="screens/search.js"></script>
+  <script src="screens/assistant.js"></script>
+  <script src="screens/cart.js"></script>
+  <script src="screens/checkout.js"></script>
+  <script src="screens/tracking.js"></script>
+  <script src="screens/orders.js"></script>
+  <script src="screens/notifications.js"></script>
+  <script src="screens/profile.js"></script>
+
+  <!-- App Entrypoint -->
+  <script src="js/app.js"></script>
+</body>
+</html>
